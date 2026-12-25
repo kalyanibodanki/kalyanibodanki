@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Kalyani Bodanki - Aspiring Frontend Developer">
+</p> 
 # Hi, I'm Kalyani Bodanki 👋
 
 ### Aspiring Frontend Developer | MCA Student
