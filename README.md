@@ -1,48 +1,50 @@
 # Hi, I'm Kalyani Bodanki 👋
 
-### MCA Student | Aspiring Python Developer | AI Enthusiast
+### Aspiring Frontend Developer | MCA Student
 
 Welcome to my GitHub profile!
 
-I'm an MCA student passionate about Python development, Artificial Intelligence, and building practical applications. I enjoy learning new technologies and turning ideas into real-world projects.
+I'm an MCA student passionate about frontend development and creating responsive, user-friendly web applications. I enjoy transforming ideas into interactive websites and continuously improving my development skills.
 
 ### 👩‍💻 About Me
 - 🎓 Pursuing Master of Computer Applications (MCA).
-- 💻 Interested in Python Development and Artificial Intelligence.
-- 🚀 Building real-world software applications.
-- 🌱 Continuously learning and improving my technical skills.
-- 🎯 Aspiring to start my career in software development.
+- 💻 Interested in Frontend Development and UI design.
+- 🚀 Building practical web applications.
+- 🌱 Learning modern web technologies.
+- 🎯 Aspiring to become a professional Frontend Developer.
 
 ### 🛠️ Technical Skills
+
+- **Frontend:** HTML, CSS, JavaScript, React
 - **Programming:** Python, C++
-- **Web Technologies:** HTML, CSS, JavaScript, React
 - **Database:** SQL
-- **AI:** Artificial Intelligence, Prompt Engineering, RAG
+- **Other Interests:** Artificial Intelligence, Prompt Engineering
 
 ### 🚀 Featured Projects
 
-**1. Agentic RAG Research Assistant**
+**1. Careerixa – Resume Verification Platform**
 
-An AI-powered research assistant designed to retrieve, analyze, and generate answers from scientific research papers.
+A web application focused on resume verification and career development.
 
-[View Project on GitHub](https://github.com/kalyanibodanki/Agentic-RAG-Research-Assistant)
+[Explore Careerixa](https://careerixa.vercel.app/)
 
-**2. Careerixa – Resume Verification Platform**
+**2. Agentic RAG Research Assistant**
 
-A web application focused on resume verification and career-related support.
+An AI-powered research assistant that retrieves and analyzes scientific research papers.
 
-[Visit Careerixa](https://careerixa.vercel.app/)
+[View on GitHub](https://github.com/kalyanibodanki/Agentic-RAG-Research-Assistant)
 
 **3. Student Administration System**
 
-A web-based application developed using React, Flask, and SQL for student administration.
+A web application developed using React, Flask, and SQL for student administration.
 
-[View Project on GitHub](https://github.com/kalyanibodanki/student-admission-app-flask-and-react-main)
+[View on GitHub](https://github.com/kalyanibodanki/student-admission-app-flask-and-react-main)
 
-### 📚 Currently Learning
-- Advanced Python Programming
-- Artificial Intelligence and Agentic AI
-- Software Development
+### 🌱 Currently Learning
+- Advanced JavaScript
+- React Development
+- Responsive Web Design
+- Frontend UI/UX Principles
 
 ### 📫 Connect With Me
 - GitHub: [@kalyanibodanki](https://github.com/kalyanibodanki)
